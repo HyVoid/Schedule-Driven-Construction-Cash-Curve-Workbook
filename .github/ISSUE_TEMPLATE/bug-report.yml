@@ -1,14 +1,29 @@
-name: "Product Bug Report"
-description: "Report a reproducible issue in Schedule-Driven Construction Cash Curve Workbook."
+name: "🐛 Bug Report (Formula / Template Defect)"
+description: "Report a reproducible calculation issue, layout bug, or web demo defect in Schedule-Driven Construction Cash Curve Workbook."
 title: "[Bug]: "
 labels: ["bug", "triage"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for helping improve this tool. Please report one issue per submission.
-        **Do not include personal data, credentials, confidential business records, or unredacted source documents.**
-        Use fabricated or fully de-identified examples only.
+        Thank you for helping us keep **Schedule-Driven Construction Cash Curve Workbook** accurate and reliable! Please report **one issue per submission**.
+
+        **Privacy Reminder:** Please use sample/fake numbers only. Never attach real client contracts, invoices, bank statements, credentials, or unredacted business records. Use fabricated or fully de-identified examples only.
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Where did the issue occur?"
+      options:
+        - "Microsoft Excel 365 (Windows)"
+        - "Microsoft Excel 365 (Mac)"
+        - "Microsoft Excel 2021 (Desktop)"
+        - "Excel for the web"
+        - "Free Browser Web Demo"
+        - "Google Sheets / imported workbook"
+        - "Other Excel Version / not sure"
+    validations:
+      required: true
 
   - type: dropdown
     id: problem_area
@@ -27,16 +42,16 @@ body:
       required: true
 
   - type: dropdown
-    id: environment
+    id: sheet_module
     attributes:
-      label: "Where did the issue occur?"
+      label: "Affected Area / Tab"
       options:
-        - "Microsoft Excel for Windows"
-        - "Microsoft Excel for Mac"
-        - "Excel for the web"
-        - "Free browser-based demo"
-        - "Google Sheets / imported workbook"
-        - "Other / not sure"
+        - "00_CONFIG (Parameters)"
+        - "01_INPUT (Bid Items & Validation)"
+        - "02_ENGINE (Calculation / Audit Status)"
+        - "03_MODULE_A (Schedule / Gantt View)"
+        - "04_MODULE_B (Cash Curve / S-Curve View)"
+        - "Browser Web Demo"
     validations:
       required: true
 
@@ -50,11 +65,11 @@ body:
       required: true
 
   - type: textarea
-    id: summary
+    id: description
     attributes:
-      label: "What happened?"
-      description: "Describe the problem and the task you were trying to complete."
-      placeholder: "I used fabricated sample data and noticed..."
+      label: "What happened vs. What you expected?"
+      description: "Describe the problem, the task you were trying to complete, and what you expected to happen."
+      placeholder: "Example: When switching Time Scale from Weekly to Monthly with 15 bid items, Audit Status shows CHECK with a $0.02 variance."
     validations:
       required: true
 
@@ -70,15 +85,14 @@ body:
       required: true
 
   - type: textarea
-    id: reproduction_steps
+    id: steps
     attributes:
-      label: "Steps to reproduce"
+      label: "Steps to Reproduce (with synthetic sample values)"
       description: "List the minimum steps using synthetic or de-identified data."
       placeholder: |
-        1. Open the relevant sheet or demo.
-        2. Enter fabricated sample values.
-        3. Run the calculation or select the relevant option.
-        4. Observe the unexpected result.
+        1. Set CFG_TIME_SCALE = Monthly
+        2. Enter Item 001 with $10,000 from 2026-01-15 to 2026-03-10
+        3. Observe cell...
     validations:
       required: true
 
