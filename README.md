@@ -1,123 +1,163 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# Construction Cash Flow Excel Template & Schedule-Driven S-Curve Workbook
+# Construction Cash Flow Excel Template & Automated S-Curve Workbook
 
 <img width="1920" height="828" alt="image" src="https://github.com/user-attachments/assets/3dedcabb-bf31-4cc6-8f10-513988fa20ed" />
 
-> **A free, schedule-driven construction cash flow Excel template and web-based workbook. Seamlessly convert your construction schedule (WBS) and bid-item register (Schedule of Values) into an automated project S-curve, time-phased cost forecast, and planned progress tracker — without maintaining separate financial and scheduling models.**
+> **Turn your Schedule of Values (bid items) and job dates into an automated Construction Cash Flow Forecast, Gantt Schedule, and Project S-Curve in minutes.** Built for small-to-midsize contractors, estimators, and project managers who want clear, client-ready financial baselines in Excel — without paying $300+/month for complex enterprise software.
 
 ![Apache License 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
-![Platform](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel-informational.svg)
-![Tool Type](https://img.shields.io/badge/Tool-Project%20Controls%20%26%20Cost%20Forecasting-success.svg)
+![Platform](https://img.shields.io/badge/Platform-Excel%20%2B%20Free%20Web%20Demo-informational.svg)
+![Tool Type](https://img.shields.io/badge/Tool-Construction%20Cash%20Flow%20%26%20S--Curve-success.svg)
 
-> **Try the interactive web-based dashboard below. If you require offline records, AIA billing audit trails, and repeated use across multiple jobs, download the full Excel implementation.**
+> **Start by testing the schedule-to-cash logic in the free browser demo below. Ready to run real jobs offline, keep local audit trails, and reuse the tool across every bid? Grab the complete Excel workbook.**
 >
-> **🌐 Try the Web App** → [Launch the Free Construction Cash Flow Web Application](https://hyvoid.github.io/Schedule-Driven-Construction-Cash-Curve-Workbook/)
+> **🌐 Test the Logic Free (2-Min Web Sandbox)** → [Launch the Interactive Construction Cash Flow Web Demo](https://hyvoid.github.io/Schedule-Driven-Construction-Cash-Curve-Workbook/)
 > 
-> **📥 Download Template** → [Download the Reusable Construction Cash Flow Excel Workbook (.xlsx)](https://theseusworkshop.com/l/cfiphb?utm_source=github&utm_medium=GitHub%20README)
+> **📥 Get the Full Excel Workbook (.xlsx)** → [View Full Features & Download the Reusable Excel Template on Theseus Workshop](https://theseusworkshop.com/l/cfiphb?utm_source=github&utm_medium=GitHub%20README) *(One-time purchase · No monthly SaaS fees · Continuously maintained)*
 
-## Construction Cash Flow Pain Points vs. Solutions
+---
 
-Instead of manual tracking, this workbook uses a “pain point-to-solution” mapping to automate your project controls:
+## Why Most Construction Cash Flow Spreadsheets Fail (3 Costly Blind Spots)
 
-| Construction Management Pain Point (What you struggle with) | Schedule-Driven Dashboard Solution (What this tool tracks) |
-| :--- | :--- |
-| **Disconnected Project Timing & Billing** | **Active Bid Items per Period:** Automatically aligns planned start and completion dates to the master project timeline (WBS). |
-| **Inaccurate Revenue & Cost Forecasting** | **Time-Phased Project Value:** Calculates exact planned value released per month/week, replacing flat contract averages. |
-| **Lack of Baseline Visibility** | **Cumulative Planned Progress:** Maps how the project is expected to physically move from 0% to 100% completion. |
-| **Cash Deficits & Working Capital Issues** | **Cash Flow Peak Identification:** Visually highlights periods of concentrated project activity and high cash/value requirements. |
-| **Unbalanced Schedule of Values (SOV)** | **Automated Bid Reconciliation:** Features an explicit audit status to ensure the time-phased model reconciles perfectly to the original bid total. |
-| **Siloed Project Management Silos** | **Unified Calculation Engine:** Connects the construction schedule and cash curve directly, ensuring both views originate from the identical dataset. |
+If you have ever won a profitable job on paper — only to feel a sudden cash crunch halfway through construction — you have already met the hardest rule in construction finance: **cash follows the schedule, not the calendar average.**
 
-## Spreadsheet Preview
+Many growing contractors and newer project managers rely on hand-built spreadsheets that fall into three predictable traps:
 
-Want to take a closer look before downloading? You can preview the spreadsheet in Google Sheets to explore its layout, structure, and calculation logic.
+### 1. The "Flat Average" Trap (Why Dividing Contract Value by Months Causes Cash Crunches)
+Suppose you win a **$600,000, 6-month project**. A common mistake is planning for $100,000 of work and billing every month.
 
-**[View Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1cosaKeNFCte7ThkHfIxc985elPG_3twP/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+In real construction, work never happens in a straight line — it follows a **Construction S-Curve**:
+- **Early phase (Mobilization & Permits):** Slow spend and low billings.
+- **Middle phase (Peak Overlap):** Sitework, concrete, framing, and MEP rough-in collide at the same time. A single month can easily demand **$180,000–$220,000** in labor, subcontractors, and material float.
+- **Late phase (Finishes & Punch List):** Activity tapers off toward 100% completion.
 
-> **Note on Compatibility:** The Google Sheets preview may display occasional `#NAME?` errors or formula warnings due to differences between Google Sheets and Microsoft Excel formula compatibility. These are preview-only compatibility issues and do not affect the functionality of the original Excel workbook. For the intended formula behavior and full functionality, please download and open the `.xlsx` file in Microsoft Excel.
+If you forecast with flat averages, you do not see the **peak cash month** coming until subcontractor invoices are already sitting on your desk.
 
-## How to Use This Construction Cost Forecasting Tool (Quick Start Guide)
+### 2. The "Two-File Drift" Trap (Schedule in One Sheet, Cash Flow in Another)
+On an active jobsite, dates slip and change orders happen. When your Gantt schedule lives in one file and your cash flow forecast lives in a separate spreadsheet, pushing *"Foundation"* back two weeks never updates your monthly cash curve. Before long, your schedule says one thing, your cash forecast says another, and you are making working-capital decisions on outdated numbers.
 
-Follow these steps to generate your project baseline. 
+### 3. The "Fake Smooth Curve" Trap (Hidden Math That Breaks Owner & Lender Trust)
+Dragging formulas across 20+ weekly or monthly columns is tedious and fragile. One missed cell or broken range can quietly drop $25,000 off your forecast — or double-count a milestone. The chart still *looks* like a smooth S-curve, until an owner, bank, or project reviewer notices your time-phased numbers no longer add up to 100% of the contract.
 
-1. **Configure Project Timeline & Currency Parameters**
-   Set up your reporting currency, timeline granularity (Weekly/Monthly), and capital allocation method (Linear vs. Completion-period) in the configuration tab. 
+---
 
-2. **Import Schedule of Values (SOV) & Bid-Item Register**
-   Paste your project metadata and construction estimate directly into the input area. Core required fields: Item Code, Description, Contract Amount, Planned Start Date, and Planned Completion Date.
+## How This Workbook Solves It (The Schedule-Driven Principle)
 
-3. **Auto-Generate the Cash Flow S-Curve & Progress Baseline**
-   Let the calculation engine dynamically build the project-wide timeline. It identifies active WBS periods, distributes the planned value, and aggregates data into project-level progress metrics.
+You do not need Primavera P6, Procore, or an accounting degree to fix this. You just need one clean rule: **enter your bid items and dates once, and let one calculation engine drive both your schedule and your cash curve.**
 
-4. **Review Analytics & Export for Repeated Project Use (CTA)**
-   Review Module A (Schedule & Progress Gantt) and Module B (Time-Phased Value & S-Curve). **[Download the Offline Excel Workbook Version](https://theseusworkshop.com/l/cfiphb?utm_source=github&utm_medium=GitHub%20README)** to save this specific project baseline, maintain local audit trails, and reuse the template for your next construction bid.
+```text
+Your Bid List (Schedule of Values) + Planned Start & End Dates
+                            │
+                            ▼
+          Automated Schedule-Driven Excel Engine
+                            │
+        ┌───────────────────┼───────────────────┐
+        ▼                   ▼                   ▼
+  Gantt Schedule      Cash Flow S-Curve    100% Bid Audit
+ (When work runs)    (Peak cash periods)  (PASS / CHECK)
+```
 
-## Why Built This Construction Financial Modeling Tool? (The Schedule vs. Cost Gap)
+- **Zero double entry:** Change a start date or bid amount once, and your Gantt chart, monthly/weekly cash curve, and progress percentages update instantly.
+- **Built for real billing rules:** Switch between **Linear Pro-Rata** (spread evenly across active weeks/months) or **Lump-Sum at Completion** (release 100% when the item finishes) with a single setting.
+- **Automatic reconciliation check:** The workbook continuously verifies that your time-phased forecast equals your exact original bid total and lands at `100.00%` completion — giving you a clear **`PASS / CHECK`** badge before you ever share the report.
 
-In construction project management, critical path schedules (CPM) and project-value forecasts are often maintained as completely separate analytical objects. 
+---
 
-A bid schedule tells the project team **when work is expected to happen**, while a separate cash-flow spreadsheet estimates **when project capital is expected to be released**. The problem is that these two documents inevitably suffer from baseline drift.
+## Manual Spreadsheets vs. This Schedule-Driven Excel Workbook
 
-* A completion date changes in the schedule, but the cost forecasting model is not updated.
-* A change order (CO) alters a bid item, but the financial model still uses the old contract-value base.
-* A project manager presents a plausible-looking Earned Value (EVM) S-curve, but the underlying time-phased total no longer reconciles to the original Schedule of Values (SOV).
-
-This workbook treats the bid-item register and planned dates as the **single source of truth**, deriving both the schedule view and the cash/value curve from that exact source. 
-
-Instead of treating Earthwork as an independently maintained monthly financial forecast, this model dynamically asks: *"Which project periods overlap the Earthwork dates, and how should its contract value be released across those periods?"*
-
-## Overcoming Common Construction Planning Hurdles 
-
-| Project Controls Challenge | Manual Spreadsheets (Without this Tool) | Automated S-Curve Dashboard (With this Tool) |
+| Everyday Contractor Struggle | DIY Manual Spreadsheets | This Schedule-Driven Workbook |
 | :--- | :--- | :--- |
-| **Schedule vs. Financial Drift** | Dates and AIA billing periods easily fall out of sync. | Both views originate dynamically from the same bid-item baseline. |
-| **Static Contract Forecasting** | Project timing and monthly burn rates remain invisible. | Contract value is automatically distributed across granular project periods. |
-| **Complex WBS Schedules** | Requires manual timeline expansion and error-prone formula copying. | Dynamic array formulas generate and expand the timeline as the project scales. |
-| **Progress vs. Actual Value** | Progress tracking requires a separate, manual weighting exercise. | Period value is automatically normalized into planned progress contribution (%). |
-| **Change Order Management** | Modifications to bid items require updating multiple downstream tabs. | Calculation chain instantly propagates date and value changes across all views. |
-| **Hidden Calculation Errors** | A smooth visual curve can easily hide critical reconciliation errors. | Bid totals, time-phased totals, variances, and 100% completion metrics are explicitly audited. |
+| **Surprise Working-Capital Crunches** | Flat monthly averages hide when heavy trades overlap. | **Peak Cash Spotlight:** Automatically highlights the exact weeks or months with the highest value and cash demand. |
+| **Schedule vs. Cash Flow Mismatch** | Moving a start date breaks the financial forecast until you manually fix it. | **Single Source of Truth:** Gantt schedule and cash flow S-curve pull dynamically from the same bid-item table. |
+| **Rebuilding Columns for Every New Job** | Copy-pasting formulas for 12-week vs. 18-month jobs wastes hours. | **Auto-Expanding Timeline:** Switches cleanly between Weekly and Monthly views and scales automatically with your project dates. |
+| **Embarrassing Math Errors in Meetings** | Smooth charts can hide broken sums or dropped bid items. | **Built-In Audit Status:** Automatically checks Bid Total vs. Forecast Total and flags variances before you send it out. |
+| **Guessing Physical Progress (%)** | Tracking planned % complete requires a separate manual weighting sheet. | **Auto-Weighted Progress:** Converts period dollar values into cumulative planned progress (`0%` to `100%`) automatically. |
+| **Paying for Enterprise Software Bloat** | $300–$1,000+/month subscriptions with features small teams never touch. | **Simple, Cost-Friendly Excel:** Pay once, open in Microsoft Excel, and get client-ready output in minutes. |
 
-## Use Cases: Who Needs This Construction Schedule & Cash Flow Template?
+---
 
-This workbook is designed for construction professionals who need a lightweight, accurate way to connect a bid-item schedule with planned project-value timing, specifically targeting the following roles and workflows:
+## From Raw Bid Sheet to Client-Ready S-Curve in 4 Steps
 
-* **General Contractors & Builders:** Looking for a reliable *contractor payment schedule template* to forecast subcontractor payouts versus owner progress billings.
-* **Construction Project Managers (PMs):** Needing a *construction project manager schedule Excel* to align physical site progress with the financial baseline without opening heavy enterprise software.
-* **Estimators & Pre-construction Teams:** Requiring a *bid tracker and cost forecasting tool* to model cash flow requirements and capital needs before officially breaking ground.
-* **Project Controls & Financial Reviewers:** Using this as an *Earned Value Management (EVM) dashboard* to audit if the time-phased model cleanly reconciles to the original contract values.
+No macros to fight, no formulas to write, and no steep learning curve:
 
-It is particularly suited to projects where the recurring analytical question is: **“Given the planned timing of each WBS bid item, how should total contract value appear across the project timeline?”**
+1. **Set Your Job Basics (`00_CONFIG`)**  
+   Choose your currency symbol, timeline scale (**Weekly** or **Monthly**), and allocation rule (**Linear Pro-Rata** vs. **Lump-Sum at Completion**).
 
-*(Note: This tool is deliberately focused: one project, one bid-item source, one calculation engine, and two management views. It is not designed to replace Primavera P6, heavy enterprise accounting platforms, or full-scale construction ERPs, but rather to bridge the gap between them seamlessly without requiring spreadsheet engineering expertise.)*
+2. **Paste Your Bid Items & Dates (`01_INPUT`)**  
+   Drop in your Schedule of Values: *Item Code, Description, Contract Amount, Planned Start Date,* and *Planned Completion Date*. Built-in row validation immediately catches missing dates or typos before they affect your numbers.
 
-## About
+3. **Review Your Auto-Generated Schedule & S-Curve (`03_MODULE_A` & `04_MODULE_B`)**  
+   - **Module A (Schedule & Gantt View):** Visualizes active trade windows alongside weekly/monthly planned progress (%).
+   - **Module B (Cash Flow & S-Curve View):** Summarizes total contract value, project duration, **peak period cash requirement**, and cumulative S-curve tables ready for management or lender review.
 
-I build lightweight Excel-based decision-support tools for situations with too many moving parts to hold in a project manager's head but not enough complexity to justify a full enterprise system.
+4. **Check `Audit: PASS` & Reuse on Your Next Bid**  
+   Confirm your reconciliation status is green, save a clean baseline copy for your project records, and reuse the master template on every future estimate.
 
-The central question is simple:
+---
 
-> **What information needs to be in one place to make the next operational decision confidently?**
+## Free Web Demo vs. Full Reusable Excel Workbook (.xlsx)
 
-`Schedule-Driven Construction Cash Curve Workbook` applies that approach to the connection between construction scheduling, planned progress, and project-value timing.
+Not sure if the workflow fits your project? Test the logic right now, then decide if you want the full offline Excel workbook for daily business use.
 
-It packages a repeatable analytical method into a workbook rather than turning the problem into a larger software system.
+| Feature | Free Web App Demo | Google Sheets Layout Preview | Full Excel Workbook (`.xlsx`) |
+| :--- | :--- | :--- | :--- |
+| **Best For** | Testing the S-curve concept in 2 minutes | Quick visual look at tabs & layout | Real bids, active jobs & client/lender reports |
+| **Save & Reuse Unlimited Projects** | Browser session only | Read-only preview | **Yes — unlimited local project copies** |
+| **100% Offline Data Privacy** | Runs in browser | Cloud preview | **Yes — bid pricing stays on your PC** |
+| **Full Dynamic Array Engine** | Simplified web version | Static preview* | **Full native Excel formulas & audit controls** |
+| **Client-Ready Gantt & S-Curve Printouts** | Basic view | Preview only | **Yes — formatted for owners, banks & AIA prep** |
+| **Pricing & Updates** | Free | Free | **One-time purchase · Ongoing bug fixes & updates** |
 
-## Technical Details
+- **🌐 Try the Free Web Demo:** [Launch Browser Sandbox](https://hyvoid.github.io/Schedule-Driven-Construction-Cash-Curve-Workbook/)
+- **👀 Preview the Spreadsheet Layout:** [View Read-Only Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1cosaKeNFCte7ThkHfIxc985elPG_3twP/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
+  > *\*Compatibility Note: Because the real `.xlsx` workbook uses modern Microsoft Excel dynamic array functions (`MAKEARRAY`, `SCAN`, `LET`, `HSTACK`) so you never have to drag formulas manually, Google Sheets may display `#NAME?` in the read-only preview. This is strictly a Google Sheets preview limitation — all formulas calculate cleanly in Microsoft Excel (365 / 2021+).*
+- **📥 Ready for Real Jobs?** → **[Get the Full Construction Cash Flow Excel Workbook (.xlsx)](https://theseusworkshop.com/l/cfiphb?utm_source=github&utm_medium=GitHub%20README)**
+
+---
+
+## Who This Template Is Built For
+
+This workbook is designed for people wearing multiple hats on real construction projects — where looking organized, protecting cash flow, and making fast decisions matter more than mastering enterprise software:
+
+- **Small & Midsize General Contractors:** Forecast subcontractor payouts against expected progress billings so you know your exact working-capital needs weeks ahead of time.
+- **New & Growing Construction Project Managers:** Walk into owner, superintendent, or bank meetings with a clean, reconciled Gantt schedule and cash flow S-curve — without spending your weekend wrestling Excel formulas.
+- **Estimators & Pre-Construction Teams:** Stress-test whether a bid's cash flow curve is sustainable *before* signing the contract.
+- **Owners, Lenders & Project Reviewers:** Verify that a contractor's submitted schedule actually ties out to 100% of the Schedule of Values.
+
+> **Honest Scope Check:** This tool is deliberately focused — one project, one bid-item source, one calculation engine, and two clean management dashboards. It is **not** meant to replace full accounting suites (like QuickBooks/Sage) or heavy enterprise schedulers (like Primavera P6). It bridges the practical gap between them so you can get reliable answers in 10 minutes instead of 10 weeks.
+
+---
+
+## About Theseus Workshop
+
+**Theseus Workshop** builds practical, ready-to-use Excel decision toolkits for small and midsize businesses.
+
+Our philosophy is simple: **you should not have to pay thousands of dollars a year for bloated enterprise software just to solve a clear, everyday business decision.** Every workbook in our catalog is built to be:
+- **Fast to adopt:** Paste your real numbers and get decision-ready output immediately.
+- **Cost-friendly:** Pay once for a tool that pays for itself on your very first project.
+- **Built to last:** Actively maintained, refined, and bug-fixed based on real-world user feedback.
+
+The central question behind every tool we build:
+> **What information needs to be in one clear place so you can make your next business decision with confidence?**
+
+---
+
+## Technical Details & Formula Transparency
 
 <details>
-<summary>For technical reviewers, Excel practitioners, and collaborators</summary>
+<summary>Under the Hood: Workbook Architecture, Dynamic Array Formulas & Audit Logic (For Excel Pros & Reviewers)</summary>
 
 ### Workbook Architecture
 
 The workbook uses a **1-1-2 architecture**:
 
-* **1 input layer** — `01_INPUT`
-* **1 calculation engine** — `02_ENGINE`
-* **2 presentation views** — `03_MODULE_A` and `04_MODULE_B`
-* **1 configuration/control layer** — `00_CONFIG`
+- **1 input layer** — `01_INPUT`
+- **1 calculation engine** — `02_ENGINE`
+- **2 presentation views** — `03_MODULE_A` and `04_MODULE_B`
+- **1 configuration/control layer** — `00_CONFIG`
 
-The central design principle is that the calculation engine acts as the **Single Source of Truth (SSOT)** for the time-phased project model. Module A and Module B do not independently reconstruct the schedule or cash curve. They consume the engine outputs. 
+The central design principle is that the calculation engine acts as the **Single Source of Truth (SSOT)** for the time-phased project model. Module A and Module B do not independently reconstruct the schedule or cash curve. They consume the engine outputs.
 
 ```text
                     External Bid / Schedule Data
@@ -161,15 +201,15 @@ The central design principle is that the calculation engine acts as the **Single
 
 ### Workbook Layers
 
-| Sheet         | Role               | Primary User                                    | Core Responsibility                                      |
-| ------------- | ------------------ | ----------------------------------------------- | -------------------------------------------------------- |
-| `00_CONFIG`   | Control Layer      | Model maintainer / analyst                      | Central parameters and audit thresholds                  |
-| `01_INPUT`    | Data Input Layer   | Project manager / estimator                     | Project metadata and bid-item schedule                   |
-| `02_ENGINE`   | Calculation Layer  | Protected backend                               | Timeline, allocation matrix, aggregation, reconciliation |
-| `03_MODULE_A` | Presentation Layer | Project manager / superintendent / DOT reviewer | Schedule and Gantt-style progress view                   |
-| `04_MODULE_B` | Presentation Layer | Management / owner / finance                    | Planned value, peak period, and S-curve view             |
+| Sheet | Role | Primary User | Core Responsibility |
+| :--- | :--- | :--- | :--- |
+| `00_CONFIG` | Control Layer | Model maintainer / analyst | Central parameters and audit thresholds |
+| `01_INPUT` | Data Input Layer | Project manager / estimator | Project metadata and bid-item schedule |
+| `02_ENGINE` | Calculation Layer | Protected backend | Timeline, allocation matrix, aggregation, reconciliation |
+| `03_MODULE_A` | Presentation Layer | Project manager / superintendent / DOT reviewer | Schedule and Gantt-style progress view |
+| `04_MODULE_B` | Presentation Layer | Management / owner / finance | Planned value, peak period, and S-curve view |
 
-The source blueprint explicitly separates these five sheets to prevent cross-layer contamination and duplicate data entry. 
+The source blueprint explicitly separates these five sheets to prevent cross-layer contamination and duplicate data entry.
 
 ### Core Data Flow
 
@@ -185,7 +225,7 @@ Input & Validation
 Timeline Generation
      │
      ▼
-Item × Period Allocation Matrix
+Item x Period Allocation Matrix
      │
      ├───────────────┐
      ▼               ▼
@@ -196,21 +236,21 @@ Progress View     Cash/Value View
        Audit / Reconciliation
 ```
 
-The input layer contains project metadata and bid-item information. Each input row is validated before entering the calculation layer. The engine then determines the global project timeline and allocates each bid item's contract value to active periods according to the configured allocation rule. 
+The input layer contains project metadata and bid-item information. Each input row is validated before entering the calculation layer. The engine then determines the global project timeline and allocates each bid item's contract value to active periods according to the configured allocation rule.
 
 ### `00_CONFIG` — Control Layer
 
 The configuration layer centralizes five model parameters:
 
-| Parameter         | Purpose                   | Example  |
-| ----------------- | ------------------------- | -------- |
-| `CFG_CURRENCY`    | Reporting currency symbol | `$`      |
-| `CFG_TIME_SCALE`  | Timeline granularity      | `Weekly` |
-| `CFG_ALLOC_RULE`  | Time-phasing method       | `1`      |
-| `CFG_ROUND_TOLER` | Reconciliation tolerance  | `0.01`   |
-| `CFG_WARN_LIMIT`  | Warning threshold         | `0.00`   |
+| Parameter | Purpose | Example |
+| :--- | :--- | :--- |
+| `CFG_CURRENCY` | Reporting currency symbol | `$` |
+| `CFG_TIME_SCALE` | Timeline granularity | `Weekly` |
+| `CFG_ALLOC_RULE` | Time-phasing method | `1` |
+| `CFG_ROUND_TOLER` | Reconciliation tolerance | `0.01` |
+| `CFG_WARN_LIMIT` | Warning threshold | `0.00` |
 
-The design principle is to avoid embedding business constants throughout downstream formulas. Configuration values are referenced from the control layer instead. 
+The design principle is to avoid embedding business constants throughout downstream formulas. Configuration values are referenced from the control layer instead.
 
 ### `01_INPUT` — Project and Bid-Item Input
 
@@ -218,28 +258,28 @@ The input sheet is the routine operating interface.
 
 Project-level metadata includes:
 
-* `Project_Name`
-* `Contract_Number`
-* `County_Location`
-* `Contractor_Name`
-* `Schedule_Data_Date`
+- `Project_Name`
+- `Contract_Number`
+- `County_Location`
+- `Contractor_Name`
+- `Schedule_Data_Date`
 
 The bid-item table contains:
 
-* `Bid_Item_Code`
-* `Bid_Item_Description`
-* `Bid_Item_Amount`
-* `Planned_Start_Date`
-* `Planned_Completion_Date`
-* `Manual_Weight_Pct`
+- `Bid_Item_Code`
+- `Bid_Item_Description`
+- `Bid_Item_Amount`
+- `Planned_Start_Date`
+- `Planned_Completion_Date`
+- `Manual_Weight_Pct`
 
 The system then derives:
 
-* `Calculated_Duration_Days`
-* `Calculated_Weight_Pct`
-* `Row_Validation_Status`
+- `Calculated_Duration_Days`
+- `Calculated_Weight_Pct`
+- `Row_Validation_Status`
 
-The manual weight is optional. When it is left blank, the model can derive the effective weight from bid-item value. 
+The manual weight is optional. When it is left blank, the model derives the effective weight from bid-item value.
 
 ### Input Validation
 
@@ -248,25 +288,25 @@ The row-level validation layer checks for:
 ```text
 Missing description
         │
-        ├── FAIL → "Item description missing"
+        ├── FAIL -> "Item description missing"
         │
 Valid amount?
         │
-        ├── FAIL → "Amount must be > 0"
+        ├── FAIL -> "Amount must be > 0"
         │
 Valid dates?
         │
-        ├── FAIL → "Start/end date missing"
+        ├── FAIL -> "Start/end date missing"
         │
 Completion >= Start?
         │
-        ├── FAIL → "Completion before start"
+        ├── FAIL -> "Completion before start"
         │
         ▼
       PASS
 ```
 
-This prevents malformed rows from silently propagating into the time-phased calculation matrix. 
+This prevents malformed rows from silently propagating into the time-phased calculation matrix.
 
 ### `02_ENGINE` — Single Calculation Source
 
@@ -277,7 +317,7 @@ The calculation engine performs four core functions:
 3. Generate the weekly or monthly project timeline.
 4. Allocate every valid bid item across the resulting periods.
 
-It also aggregates period values, calculates cumulative values and progress percentages, and maintains the reconciliation controls. 
+It also aggregates period values, calculates cumulative values and progress percentages, and maintains the reconciliation controls.
 
 The resulting engine outputs include:
 
@@ -325,7 +365,7 @@ The start date of each period is then derived from the configured time scale:
 )
 ```
 
-Weekly periods use seven-day increments. Monthly periods advance by calendar month. Period end dates are then derived using either `+6` days for weekly periods or `EOMONTH` for monthly periods. 
+Weekly periods use seven-day increments. Monthly periods advance by calendar month. Period end dates are then derived using either `+6` days for weekly periods or `EOMONTH` for monthly periods.
 
 ### Time-Phased Allocation
 
@@ -349,34 +389,26 @@ AND
 Period Start <= Item Finish
 ```
 
-The engine counts the number of active periods for each item and uses that count as the denominator for linear allocation. 
+The engine counts the number of active periods for each item and uses that count as the denominator for linear allocation.
 
 Two allocation rules are supported:
 
 **Rule 1 — Linear Pro-Rata**
 
 ```text
-Period Allocation
-=
-Bid Item Amount
-÷
-Number of Active Periods
+Period Allocation = Bid Item Amount / Number of Active Periods
 ```
 
 **Rule 2 — Lump-Sum at Completion**
 
 ```text
-If the item's completion date
-falls within the period:
-
-Period Allocation = 100% of Item Amount
-
+If the item's completion date falls within the period:
+    Period Allocation = 100% of Item Amount
 Otherwise:
-
-Period Allocation = 0
+    Period Allocation = 0
 ```
 
-The allocation rule is controlled centrally through `CFG_ALLOC_RULE`. 
+The allocation rule is controlled centrally through `CFG_ALLOC_RULE`.
 
 ### Two-Dimensional Allocation Matrix
 
@@ -396,7 +428,7 @@ Item 003      │ value  │ value  │   0    │   0    │
               └────────┴────────┴────────┴────────┘
 ```
 
-The actual implementation dynamically determines the number of rows and columns from the input and timeline arrays, avoiding manual formula expansion. 
+The actual implementation dynamically determines the number of rows and columns from the input and timeline arrays, avoiding manual formula expansion.
 
 ### Period-Level Aggregation
 
@@ -415,7 +447,7 @@ Once the item-by-period matrix exists, the engine aggregates each column into to
 )
 ```
 
-The resulting period values are then normalized against total contract value to derive planned period progress contribution. 
+The resulting period values are then normalized against total contract value to derive planned period progress contribution.
 
 ### Cumulative S-Curve Data
 
@@ -438,7 +470,7 @@ Cumulative planned progress is then calculated by dividing cumulative planned va
 )
 ```
 
-This produces the underlying data for the project's cumulative planned-value and planned-progress S-curves. 
+This produces the underlying data for the project's cumulative planned-value and planned-progress S-curves.
 
 ### `03_MODULE_A` — Schedule / Gantt View
 
@@ -446,23 +478,22 @@ Module A converts the engine's time-phased schedule into a construction-oriented
 
 It contains:
 
-* project and contract headers;
-* data date;
-* audit status;
-* period timeline;
-* planned period progress;
-* cumulative planned progress;
-* bid-item schedule;
-* dynamic Gantt bars.
+- project and contract headers;
+- data date;
+- audit status;
+- period timeline;
+- planned period progress;
+- cumulative planned progress;
+- bid-item schedule;
+- dynamic Gantt bars.
 
-The Gantt visualization is generated as a dynamic text matrix rather than a collection of manually positioned drawing objects. 
+The Gantt visualization is generated as a dynamic text matrix rather than a collection of manually positioned drawing objects.
 
 The core rendering logic is conceptually:
 
 ```text
 If Period overlaps Item Schedule:
     render Gantt block
-
 Otherwise:
     render blank
 ```
@@ -475,20 +506,20 @@ Module B is the management-facing financial view.
 
 Its principal KPIs are:
 
-* Total contract value
-* Project duration
-* Peak period planned value
-* Audit health status
+- Total contract value
+- Project duration
+- Peak period planned value
+- Audit health status
 
 Its detailed reporting table contains:
 
-* period label;
-* period date range;
-* planned period value;
-* cumulative planned value;
-* cumulative planned percentage.
+- period label;
+- period date range;
+- planned period value;
+- cumulative planned value;
+- cumulative planned percentage.
 
-The horizontal engine output is transformed into a vertical management table so that it can be read more naturally, exported, or used as a chart source. 
+The horizontal engine output is transformed into a vertical management table so that it can be read more naturally, exported, or used as a chart source.
 
 ### Dynamic Reporting Transformation
 
@@ -517,7 +548,7 @@ The Module B reporting table uses a single dynamic-array construction:
 )
 ```
 
-This keeps the management report synchronized with the underlying project timeline rather than requiring a separately maintained reporting table. 
+This keeps the management report synchronized with the underlying project timeline rather than requiring a separately maintained reporting table.
 
 ### Audit Architecture
 
@@ -526,18 +557,10 @@ The model treats reconciliation as part of the calculation rather than as a fina
 The principal invariant is:
 
 ```text
-Original Bid Total
-        =
-Time-Phased Engine Total
+Original Bid Total = Time-Phased Engine Total
 ```
 
-The model additionally expects the cumulative planned progress to converge to:
-
-```text
-100.00%
-```
-
-The resulting audit logic can be represented as:
+The model additionally expects the cumulative planned progress to converge to `100.00%`.
 
 ```text
                     ┌───────────────────────┐
@@ -566,7 +589,7 @@ The resulting audit logic can be represented as:
                   PASS                 CHECK
 ```
 
-The central status indicator combines the value-reconciliation test with the final-progress convergence test. 
+The central status indicator combines the value-reconciliation test with the final-progress convergence test.
 
 ### Workbook Dependency Map
 
@@ -607,51 +630,45 @@ The central status indicator combines the value-reconciliation test with the fin
 
 </details>
 
-## The Business Logic & Methodology
+---
 
-The workbook uses a simple commercial principle: **project value should be analyzed in the same time dimension as the work that creates that value**.
+## Complete Your Construction Decision Toolkit
 
-Instead of starting with a cash curve and separately trying to explain why it looks the way it does, the model starts with the bid items and their planned execution windows, then converts those windows into a time-phased project-value profile.
+Cash flow forecasting is just one step in running profitable jobs. Explore other lightweight, plug-and-play Excel templates in our **Construction & Project Operations** series:
 
-* **Time-phased allocation** converts static contract values into period-level planned value, making the timing of project activity visible.
-* **Schedule-to-value linkage** keeps planned progress and planned project value derived from the same underlying work timing rather than two independent forecasts.
-* **Cumulative analysis** turns period-level values into a project-wide S-curve, making acceleration, concentration, and completion timing easier to review.
-* **Peak-period analysis** identifies the periods with the highest planned project-value release, providing a reference point for cash and execution planning.
-* **Reconciliation controls** compare the original bid total with the time-phased total and check that the cumulative model reaches its intended final state before the output is treated as internally valid. 
+- **[commercial-hvac-plumbing-bid-estimator](https://github.com/HyVoid/commercial-hvac-plumbing-bid-estimator)** — *What is a defensible, auditable bid price for this commercial MEP project?* — Estimate and track commercial MEP project costs from takeoff to final bid submission.
+- **[crew-scheduling-excel-template](https://github.com/HyVoid/crew-scheduling-excel-template)** — *Will my current crew handle the workload when project dates shift and overlap?* — Forecast crew demand and staffing gaps across a 12-month horizon to support field capacity planning.
+- **[project-time-tracking-excel-template](https://github.com/HyVoid/project-time-tracking-excel-template)** — *Which active jobs are drifting on labor cost or margin?* — Analyze project labor cost allocation and profitability across active project portfolios.
+- **[workforce-planning-payroll-excel-dashboard](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard)** — *Are we burning through contracted hours faster than planned before overtime spirals?* — Consolidate payroll spending, contracted hours, overtime ratios, and workforce utilization.
 
-The commercial objective is not to predict actual bank receipts. It is to establish a **schedule-driven planned-value baseline** that can be used as a common reference for construction planning, management review, and further financial analysis.
+<details>
+<summary>Explore More SMB Decision Toolkits from Theseus Workshop (Operations, Finance, Hospitality & Property)</summary>
+
+- **[Caf-audit-tool-for-efficient-reviews](https://github.com/HyVoid/Caf-audit-tool-for-efficient-reviews)** — Which operational dimension is costing the most revenue and does the financial leakage demand immediate intervention? — Convert structured cafe observations into a weighted diagnostic score, financial leakage estimate, and prioritized corrective action list.
+- **[Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit](https://github.com/HyVoid/Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit)** — Is the menu consistently priced across all modifier combinations and sizes or are there hidden pricing errors waiting to surface? — Centralize restaurant menu configuration, modifier pricing rules, and POS-ready menu data into one governed source of truth.
+- **[wedding-planner](https://github.com/HyVoid/wedding-planner)** — Which wedding planning tasks, costs, and timelines need coordination? — Coordinate vendor management, task tracking, and budget control across wedding planning workflows.
+- **[manufacturing-capacity-planning-template](https://github.com/HyVoid/manufacturing-capacity-planning-template)** — Is labor capacity being utilized efficiently or does the operation need different staffing or scheduling? — Transform production plans and labor data into capacity utilization, labor cost allocation, and staffing decisions.
+- **[cin7-excel-reporting-template](https://github.com/HyVoid/cin7-excel-reporting-template)** — What does Cin7 operating data say about business performance? — Translate Cin7 inventory and operations data into actionable business performance insights.
+- **[employee-performance-dashboard-excel](https://github.com/HyVoid/employee-performance-dashboard-excel)** — Which employees and projects are at risk of delivery failure and where should management intervene before deadlines pass? — Connect annual work planning, execution tracking, weighted performance evaluation, and management reporting into one continuous operational workflow.
+- **[rental-property-management-excel-template](https://github.com/HyVoid/rental-property-management-excel-template)** — Which units are losing revenue through undetected vacancy and which turnovers need immediate action? — Transform booking records into live occupancy status, vacancy intelligence, and operational alerts across an entire rental portfolio.
+- **[warehouse-billing-excel-template](https://github.com/HyVoid/warehouse-billing-excel-template)** — Are warehouse billing charges accurate and traceable to underlying operational records? — Calculate warehouse storage, handling, and transport charges into auditable customer billing statements.
+- **[landed-cost-calculator-excel](https://github.com/HyVoid/landed-cost-calculator-excel)** — Why does the SKU-level landed cost from my ERP differ from the freight forwarder's API, and which allocation method is causing the margin erosion? — Reconcile and benchmark landed cost calculations against a practitioner template to trace SKU-level cost allocation differences to their underlying accounting logic.
+- **[hoa-budget-accounting-spreadsheet](https://github.com/HyVoid/hoa-budget-accounting-spreadsheet)** — Are our HOA funds being allocated correctly and are we on track with our budget? — Categorize transactions and generate budget variance reports for HOA financial management.
+- **[homeowner-management-excel-template](https://github.com/HyVoid/homeowner-management-excel-template)** — What is my true total cost of homeownership, including all hidden expenses? — Calculate the total cost of homeownership by integrating mortgage, utilities, maintenance, and capital improvements.
+- **[shop-floor-mrp-kanban-excel-system](https://github.com/HyVoid/shop-floor-mrp-kanban-excel-system)** — Will our shift-level welding schedule run without line-stop material shortages? — Calculate BOM-driven material requirements and Kanban replenishment signals from shift-level production schedules.
+
+</details>
 
 ---
 
-## Other Tools in This Series
+## Questions, Bug Reports & Product Updates
 
-A small collection of lightweight Excel and browser-based decision-support tools covering estimating, budgeting, operational analysis, and financial planning.
+We actively maintain **Schedule-Driven Construction Cash Curve Workbook** to fix edge cases and keep every formula reliable across real-world jobs. Use the channels below so reproducible defects stay separated from general questions and feature ideas:
 
-* **[project-time-tracking-excel-template](https://github.com/HyVoid/project-time-tracking-excel-template)** — Which projects are drifting on time cost or margin? — Analyze project labor cost allocation and profitability across active project portfolios.
-* **[Caf-audit-tool-for-efficient-reviews](https://github.com/HyVoid/Caf-audit-tool-for-efficient-reviews)** — Which operational dimension is costing the most revenue and does the financial leakage demand immediate intervention? — Convert structured cafe observations into a weighted diagnostic score financial leakage estimate and prioritized corrective action list.
-* **[Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit](https://github.com/HyVoid/Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit)** — Is the menu consistently priced across all modifier combinations and sizes or are there hidden pricing errors waiting to surface? — Centralize restaurant menu configuration modifier pricing rules and POS-ready menu data into one governed source of truth.
-* **[wedding-planner](https://github.com/HyVoid/wedding-planner)** — Which wedding planning tasks costs and timelines need coordination? — Coordinate vendor management task tracking and budget control across wedding planning workflows.
-* **[manufacturing-capacity-planning-template](https://github.com/HyVoid/manufacturing-capacity-planning-template)** — Is labor capacity being utilized efficiently or does the operation need different staffing or scheduling? — Transform production plans and labor data into capacity utilization labor cost allocation and staffing decisions.
-* **[cin7-excel-reporting-template](https://github.com/HyVoid/cin7-excel-reporting-template)** — What does Cin7 operating data say about business performance? — Translate Cin7 inventory and operations data into actionable business performance insights.
-* **[employee-performance-dashboard-excel](https://github.com/HyVoid/employee-performance-dashboard-excel)** — Which employees and projects are at risk of delivery failure and where should management intervene before deadlines pass? — Connect annual work planning execution tracking weighted performance evaluation and management reporting into one continuous operational workflow.
-* **[rental-property-management-excel-template](https://github.com/HyVoid/rental-property-management-excel-template)** — Which units are losing revenue through undetected vacancy and which turnovers need immediate action? — Transform booking records into live occupancy status vacancy intelligence and operational alerts across an entire rental portfolio.
-* **[workforce-planning-payroll-excel-dashboard](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard)** — Is the organization burning through annual workforce capacity faster than planned and which departments need intervention before overtime costs spiral? — Consolidate payroll spending annual contracted hours overtime ratios and workforce utilization into one cross-department capacity planning framework.
-* **[warehouse-billing-excel-template](https://github.com/HyVoid/warehouse-billing-excel-template)** — Are warehouse billing charges accurate and traceable to underlying operational records? — Calculate warehouse storage, handling, and transport charges into auditable customer billing statements.
-* **[commercial-hvac-plumbing-bid-estimator](https://github.com/HyVoid/commercial-hvac-plumbing-bid-estimator)** — What is a defensible, auditable bid price for this commercial MEP project? — Estimate and track commercial MEP project costs from takeoff to final bid submission.
-* **[landed-cost-calculator-excel](https://github.com/HyVoid/landed-cost-calculator-excel)** — Why does the SKU-level landed cost from my ERP differ from the freight forwarder's API, and which allocation method is causing the margin erosion? — Reconcile and benchmark landed cost calculations against a practitioner template to trace SKU-level cost allocation differences to their underlying accounting logic.
-* **[hoa-budget-accounting-spreadsheet](https://github.com/HyVoid/hoa-budget-accounting-spreadsheet)** — Are our HOA funds being allocated correctly and are we on track with our budget? — Categorize transactions and generate budget variance reports for HOA financial management.
-* **[homeowner-management-excel-template](https://github.com/HyVoid/homeowner-management-excel-template)** — What is my true total cost of homeownership, including all hidden expenses? — Calculate the total cost of homeownership by integrating mortgage, utilities, maintenance, and capital improvements.
-* **[crew-scheduling-excel-template](https://github.com/HyVoid/crew-scheduling-excel-template)** — Will my current crew be able to handle the workload when project dates shift and overlap? — Forecast crew demand and staffing gaps across a 12-month horizon to support capacity planning decisions.
-* **[shop-floor-mrp-kanban-excel-system](https://github.com/HyVoid/shop-floor-mrp-kanban-excel-system)** — Will our shift-level welding schedule run without line-stop material shortages? — Calculate BOM-driven material requirements and Kanban replenishment signals from shift-level production schedules.
-
-## Questions, Feedback & Product Updates
-
-This repository supports **Schedule-Driven Construction Cash Curve Workbook**. Use the channels below to keep reproducible defects separate from general usage questions and product ideas.
-
-- **Report a reproducible technical issue:** [Open a Schedule-Driven Construction Cash Curve Workbook bug report](https://github.com/HyVoid/Schedule-Driven-Construction-Cash-Curve-Workbook/issues/new?template=bug-report.yml). Include the affected workflow, software environment, and steps to reproduce.
+- **Report a reproducible technical issue:** [Open a bug report](https://github.com/HyVoid/Schedule-Driven-Construction-Cash-Curve-Workbook/issues/new?template=bug-report.yml). Include the affected workflow, Excel version, and steps to reproduce.
 - **Ask a usage question:** [Theseus Workshop community Q&A](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
 - **Suggest an improvement or discuss a use case:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
-- **Follow product announcements:** [Product Updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
+- **Follow product announcements & version updates:** [Product Updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
 
 ### Privacy & Safe Examples
 
@@ -663,7 +680,4 @@ For any free browser-based demo, do not upload production data until you have in
 
 ## License
 
-This project is released under the **Apache License 2.0**.
-
-See the [`LICENSE`](LICENSE) file for the full license text.
-
+This repository (documentation and open web demo source) is released under the **Apache License 2.0**. See the [`LICENSE`](LICENSE) file for the full license text.
