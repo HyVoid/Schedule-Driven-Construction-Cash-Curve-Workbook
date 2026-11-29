@@ -1,0 +1,37 @@
+name: 💡 Feature or New Construction Tool Request
+description: Suggest an improvement to this workbook or tell us which construction Excel workflow you need next.
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We build lightweight, cost-friendly Excel tools for small and midsize contractors. Tell us what slows your team down!
+
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your Role
+      options:
+        - General Contractor / Business Owner
+        - Construction Project Manager (PM)
+        - Estimator / Pre-Construction
+        - Subcontractor (MEP / Civil / Finishes)
+        - Owner / Lender / Reviewer
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: pain_point
+    attributes:
+      label: What decision or workflow problem are you trying to solve?
+      placeholder: "Example: I also need to track subcontractor retainage (10% holdback) and compare planned cash flow vs. actual monthly AIA pay apps."
+    validations:
+      required: true
+
+  - type: textarea
+    id: current_workaround
+    attributes:
+      label: How are you handling it today?
+      placeholder: "Example: Manual spreadsheet / QuickBooks exports / guessing in my head..."
